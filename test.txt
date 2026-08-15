@@ -1,0 +1,12 @@
+sudo wget -O /lib/firmware/brcm/brcmfmac43602-pcie.txt \
+https://bugzilla.kernel.org/attachment.cgi?id=285753
+
+macaddr=00:90:4c:0d:f4:3e
+ccode=0
+regrev=1
+
+sudo nano /lib/firmware/brcm/brcmfmac43602-pcie.txt
+
+sudo reboot
+
+nmcli dev wifi list
